@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Darts Pro</string>
+    <string name="cd_arena_hero">صالة بطولة السهام</string>
+    <string name="cd_dartboard_3d">لوحة سهام ثلاثية الأبعاد تفاعلية</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_settings">الإعدادات</string>
+    <string name="cd_stats">الإحصائيات</string>
+    <string name="cd_sound_toggle">تبديل الصوت</string>
+    <string name="cd_zoom_toggle">تبديل تقريب اللوحة</string>
+</resources>

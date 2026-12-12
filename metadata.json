@@ -1,0 +1,6 @@
+{
+  "name": "Darts Pro",
+  "description": "Offline 3D electronic darts game with realistic physics, AI opponents, 301/501 Double Out, local tournaments, and Arabic/English RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

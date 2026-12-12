@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Darts Pro</string>
+    <string name="cd_arena_hero">Championship darts arena</string>
+    <string name="cd_dartboard_3d">Interactive 3D Dartboard</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_stats">Statistics</string>
+    <string name="cd_sound_toggle">Toggle sound</string>
+    <string name="cd_zoom_toggle">Toggle board zoom</string>
+</resources>
